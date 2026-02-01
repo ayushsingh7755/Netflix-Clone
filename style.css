@@ -1,0 +1,386 @@
+*{
+    padding: 0;
+    margin: 0;
+}
+body{
+    background-color: black;
+}
+.main{
+    background-image: url("assets/images/backimage.jpeg");
+    /* background-repeat: no-repeat; */
+    object-fit: cover;
+    height: 90vh;
+    width: 100%;
+    position: relative;
+    
+    /* background-size: max(1100px,100vw); */
+}
+.box{height: 90vh;
+    width: 100%;
+    background-color: black;
+   opacity: 0.69;
+    position: absolute;
+    top: 0;}
+.nave{width: 60vw;
+    margin: auto;
+    
+    
+    display:flex ;
+    justify-content:space-between ;
+    align-items:center;
+    height: 62px;
+
+
+}
+.nave span img{
+    width: 114px;
+    height: 50px;
+    position: relative;
+    z-index:10;
+}
+nav button{
+    position: relative;
+    z-index: 10;
+    
+
+
+}
+button:hover{
+    cursor: pointer;
+   
+}
+.hero{
+    display: flex;
+    flex-direction: column;
+    position: relative;
+    color: rgb(255, 255, 255);
+    height: calc(100% - 62px);
+    align-items: center;
+    justify-content: center;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+   font-size: 100px;
+   padding: 0 23px;
+   text-align: center;
+   bottom: 50px;
+}
+
+
+    
+
+.hero span:first-child{
+    font-size: 56px;
+    font-weight: 900;
+}
+.hero span:nth-child(2){
+    font-size: 56px;
+    font-weight: 900;
+    position: relative;
+    top:15px;
+
+}
+.hero span:nth-child(3){
+    font-size: 20px;
+    font-weight: 600;
+    position: relative;
+    top: 30px;
+}
+.hero span:nth-child(4){
+    font-size: 16px;
+    font-weight: 400;
+    position: relative;
+    top: 60px;
+} 
+.seperation{ height: 7px;
+    background-color: rgb(109, 107, 107);
+   
+
+    
+} 
+.em{
+    display: flex;
+    flex-direction: row;
+    position: relative;
+    bottom: 120px;
+    gap: 10px;
+   justify-content: center;
+   
+
+}
+button{
+    background-color: red;
+    height: 25px;
+    border-radius: 5px;
+}
+.but3{
+    width: 100px;
+    font-weight: 500;
+    height: 49px;
+    color: white;
+    font-size: 22px;
+    border: none;
+    font-style: normal;
+    width: 200px;
+}
+.inp{
+    font-weight: 300;
+    background-color: rgb(34, 27, 27);
+    opacity: .86;
+    border-radius: 4px;
+    border: none;
+   color: white;
+    
+    width: 400px;
+    font-size: 15px;
+    padding: 0 15px;
+
+}
+.but1{
+    color: white;
+    font-weight: 700;
+    background-color: rgb(36, 29, 29);
+    opacity: .87;
+    width: 100px;
+    height:35px ;
+}
+.but2{
+    color: white;
+    font-weight: 700;
+    width: 70px;
+    height: 35px;
+}
+.but{
+    position: relative;
+    left: 32px;
+
+}
+.first img{height: 276px;
+    width: 197px;
+    border-radius: 9px;
+    
+}
+.first{
+    display: flex;
+    flex-direction: row;
+    gap: 5px;
+    justify-content: center;
+    /* width: 985px; */
+    /* margin: auto; */
+    overflow: auto;
+}
+.trend{
+    color: white;
+    font-weight: 500;
+    font-size: 24px;
+    font-style: normal;
+    font-family: "Netflix Sans", "Helvetica Neue", "Segoe UI", Roboto, Ubuntu, sans-serif;
+    position: relative;
+    left: 110px;
+    bottom:23px;
+   display: inline;
+
+
+}
+.more{ 
+    width: 30vw;
+    color: white;
+    font-weight: 500;
+    font-size: 24px;
+    font-style: normal;
+    font-family: "Netflix Sans", "Helvetica Neue", "Segoe UI", Roboto, Ubuntu, sans-serif;
+    position: relative;
+    height: 110px;
+  top: 70px;
+  left: 110px;
+   /* display: inline; */
+
+}
+.second{
+    display: flex;
+    gap: 5px;
+    justify-content: center;
+    margin: 5px;
+
+}
+.second div {height: 290px;
+    width: 276px;
+    border-radius: 9px;
+    background-color: #1d182e;
+}
+
+    
+.second div svg{
+    position: relative;
+    top: 220px;
+    left: 200px;
+    
+}
+.second div span{
+    color: rgb(255, 255, 255);
+    font-size: 24px;
+    font-weight: 500;
+    font-family: "Netflix Sans", "Helvetica Neue", "Segoe UI","Roboto"," Ubuntu", "sans-serif";
+    position: relative;
+    top: 18px;
+    left: 20px;
+    display: block;
+
+}
+.second div pre{
+    color: rgba(255, 255, 255, 0.7);
+    font-size: 16px;
+    font-weight: 400;
+    font-family: "Netflix Sans", "Helvetica Neue", "Segoe UI", Roboto, Ubuntu, sans-serif;
+}
+
+.faqhead{ color: white;
+    font-weight: 500;
+    font-size: 24px;
+    font-style: normal;
+    font-family: "Netflix Sans", "Helvetica Neue", "Segoe UI", Roboto, Ubuntu, sans-serif;
+    position: relative;
+    left: 110px;
+   display: inline;
+
+}
+.faqbox{
+    width: 79vw;
+    
+    color: white;
+    display: flex;
+    background-color: #2d2d2d;
+    padding: 32px;
+    justify-content: space-between;
+    margin:13px  auto;
+}
+.faqbox svg{
+    color: white;
+    position: relative;
+    bottom: 3px;
+}
+.faqbox:hover{
+    background-color:#414141 ;
+  
+    cursor: pointer;
+}
+.faqbox span{font-size: 24px;
+    font-weight: 400;
+    color: rgb(255, 255, 255);
+    font-family: "Netflix Sans", "Helvetica Neue", "Segoe UI", Roboto, Ubuntu, sans-serif;
+
+}
+.third{
+    text-align: center;
+}
+.third span{
+    color: white;
+    text-align: center;
+    font-size: 16px;
+    font-weight: 400;
+    font-family: "Netflix Sans", "Helvetica Neue", "Segoe UI", Roboto, Ubuntu, sans-serif;
+    position: relative;
+    top: 67px;
+}
+.em2{
+    display: flex;
+    flex-direction: row;
+    margin: 80px;
+    gap: 10px;
+   justify-content: center;
+}
+.em2 input{
+    font-weight: 300;
+    background-color: #0f0f0f;
+    opacity: .86;
+    border-radius: 4px;
+    border: none;
+   color: white;
+    
+    width: 600px;
+    font-size: 15px;
+    padding: 0 15px;
+}
+.em2 button{
+    
+    font-weight: 500;
+    height: 49px;
+    color: white;
+    font-size: 22px;
+    border: none;
+    font-style: normal;
+    width: 200px;
+}
+.em2 button:hover{
+    cursor: pointer;
+    width: 205px;
+    height:57px ;
+    transition: all 0.2s ease-in-out;
+}
+.first img:hover{
+    cursor: pointer;
+}
+.footer{
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr 1fr;
+    gap: 200px;
+    
+
+
+    
+}
+footer{
+    max-width: 70vw;
+    margin: auto;
+    padding: 40px;
+    height: 40vh;
+}
+.footer-item{
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    width: 130px;
+}
+footer span{
+    color: rgba(255, 255, 255, 0.7);
+    position: relative;
+    bottom: 49px;
+    font-size: 16px;
+    font-weight: 400;
+    font-family: "Netflix Sans", "Helvetica Neue", "Segoe UI", Roboto, Ubuntu, sans-serif;
+
+    
+    
+}
+.footer a{
+    color: rgba(255, 255, 255, 0.7);
+    font-size: 14px;
+    font-weight: 400;
+    font-family:"Netflix Sans", "Helvetica Neue", "Segoe UI", Roboto, Ubuntu, sans-serif;
+}
+button{
+    transition: transform .3s ease;
+
+}
+button:hover{
+    transform: scale(1.05);
+}
+.faqbox :hover{
+    transform: scale(1.05);
+
+}
+.faqbox {
+    transition: transform .3s ease;
+}
+.first img{
+    transition: transform .3s ease;
+
+}
+.first img:hover{
+    transform: scale(1.02);
+
+}
+
+          
+
+
+
+    
